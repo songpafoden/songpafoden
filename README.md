@@ -1,4 +1,4 @@
-# Hi, I'm Dae-Geun Kim
+# Hi
 
 I'm studying artificial intelligence and learning about open source.
 
