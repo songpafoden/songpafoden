@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img" aria-label="Converter fault diagnosis: 6 of 10 steps done, 60 percent. Next: repair guide">
+<!-- One group per step. To update: change its class (done, now, todo), the percent, the count, and the aria-label. -->
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1D1026}.l{font-size:19px;text-anchor:middle}.done rect{fill:#1D1026}.now rect{fill:#fff;stroke:#1D1026;stroke-width:4;animation:p 1.6s steps(2,jump-none) infinite}.now text{font-weight:700}.todo rect{fill:#D9B8E6}@keyframes p{to{fill:#D9B8E6}}@media (prefers-reduced-motion:reduce){.now rect{animation:none}}</style>
+<rect width="1200" height="250" rx="20" fill="#BF8BD3"/>
+<text x="42" y="80" font-size="54" font-weight="700">60%</text>
+<text x="1158" y="76" font-size="26" text-anchor="end">6 of 10 steps done</text>
+<g class="done"><rect x="44" y="112" width="104" height="44"/><text class="l" x="96" y="188">Circuit</text><text class="l" x="96" y="212">simulator</text></g>
+<g class="done"><rect x="156" y="112" width="104" height="44"/><text class="l" x="208" y="188">Protection</text><text class="l" x="208" y="212">rules</text></g>
+<g class="done"><rect x="268" y="112" width="104" height="44"/><text class="l" x="320" y="188">Fault</text><text class="l" x="320" y="212">AI</text></g>
+<g class="done"><rect x="380" y="112" width="104" height="44"/><text class="l" x="432" y="188">Browser</text><text class="l" x="432" y="212">demo</text></g>
+<g class="done"><rect x="492" y="112" width="104" height="44"/><text class="l" x="544" y="188">Capacitor</text><text class="l" x="544" y="212">check</text></g>
+<g class="done"><rect x="604" y="112" width="104" height="44"/><text class="l" x="656" y="188">Survive a</text><text class="l" x="656" y="212">dead sensor</text></g>
+<g class="now"><rect x="716" y="112" width="104" height="44"/><text class="l" x="768" y="188">Repair</text><text class="l" x="768" y="212">guide</text></g>
+<g class="todo"><rect x="828" y="112" width="104" height="44"/><text class="l" x="880" y="188">Second</text><text class="l" x="880" y="212">circuit</text></g>
+<g class="todo"><rect x="940" y="112" width="104" height="44"/><text class="l" x="992" y="188">Run on</text><text class="l" x="992" y="212">a real chip</text></g>
+<g class="todo"><rect x="1052" y="112" width="104" height="44"/><text class="l" x="1104" y="188">New</text><text class="l" x="1104" y="212">design</text></g>
+</svg>

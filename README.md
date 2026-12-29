@@ -7,28 +7,75 @@
 - 🛠 I turn what I learn into **programs that actually run**
 - 🤝 GPT and Claude are part of my dev toolkit
 
+## 🚧 In Progress
+
+<table>
+  <tr>
+    <td width="1000">
+      <h3>🔧 <a href="https://github.com/songpafoden/converter-fault-diagnosis">Converter Fault Diagnosis</a></h3>
+      A power converter that finds its broken part and keeps running, tested in simulation<br />With a dead current sensor, <b>90 of 90</b> kept running (0 without it) · <a href="https://songpafoden.github.io/converter-fault-diagnosis/">Try the diagnosis demo</a><br /><br />
+      <img alt="6 of 10 steps done. Next: a guide that says what to measure first" src="https://raw.githubusercontent.com/songpafoden/songpafoden/main/assets/progress.svg" width="100%"><br /><br />
+      <b>Next:</b> a guide that tells you what to measure and fix first<br /><br />
+      <code>C</code> <code>PyTorch</code> <code>WebAssembly</code>
+    </td>
+  </tr>
+</table>
+
 ## 🚀 Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="1000">
+      <h3>🚩 <a href="https://github.com/dongramiho/smart_gachon">RED FLAG</a></h3>
+      Finds risky stocks by reading the news, and shows why<br /><b>Team project</b> · I built the stock comparison, the streaming AI chat and the community API, and fixed security holes<br /><br />
+      <code>React</code> <code>FastAPI</code> <code>SQLAlchemy</code>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="1000">
+      <h3>⚡ <a href="https://github.com/songpafoden/power-electronics-study">Power Electronics Study</a></h3>
+      Notes from a buck converter to a Vienna rectifier<br />Input current distortion <b>6.6% → 2.3%</b> in simulation, same inductor and load<br /><br />
+      <code>C</code> <code>PSIM</code> <code>TI DSP</code>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="1000">
       <h3>📈 <a href="https://github.com/songpafoden/Nasdaq-Recommendation">Nasdaq Recommendation</a></h3>
-      An AI web app that suggests Nasdaq stocks<br />from a 10-question investment test<br /><br />
+      An AI web app that suggests Nasdaq stocks from a 10-question investment test<br /><br />
       <code>FastAPI</code> <code>HyperCLOVA X</code> <code>Finnhub</code>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="1000">
       <h3>👁 <a href="https://github.com/songpafoden/computer-vision-experiments">Computer Vision</a></h3>
-      CIFAR-10 accuracy <b>39.99% → 56.26%</b><br />by changing features, plus a CNN in NumPy<br /><br />
+      CIFAR-10 accuracy <b>39.99% → 56.26%</b> by changing features, plus a CNN in NumPy<br /><br />
       <code>PyTorch</code> <code>NumPy</code> <code>OpenCV</code>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="1000">
       <h3>🫶 <a href="https://github.com/songpafoden/Friend_recommendation">Friend Match</a></h3>
       Finds your 10 best matches by MBTI and hobbies<br />Team project · Sole developer · <a href="https://songpafoden.github.io/Friend_recommendation/">Try it</a><br /><br />
       <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="1000">
       <h3>🎮 <a href="https://github.com/songpafoden/Quiz-Game">Quiz Game</a></h3>
       A network game where the server asks and grades<br />Designed for up to 20 players at once<br /><br />
       <code>Java</code> <code>Socket</code> <code>Swing</code>
@@ -36,9 +83,15 @@
   </tr>
 </table>
 
-⚡ New: [power electronics study notes](https://github.com/songpafoden/power-electronics-study), from buck converters to a Vienna rectifier
-
-🎧 There's also <a href="https://github.com/songpafoden/applied-ml-experiments">music recommendation and NLP coursework</a>
+<table>
+  <tr>
+    <td width="1000">
+      <h3>🎧 <a href="https://github.com/songpafoden/applied-ml-experiments">Applied ML</a></h3>
+      Suggests five songs from seven questions, plus NLP coursework<br /><br />
+      <code>Python</code> <code>scikit-learn</code> <code>pandas</code>
+    </td>
+  </tr>
+</table>
 
 ## 🧰 Tech Stack
 
