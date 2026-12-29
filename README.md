@@ -1,51 +1,68 @@
-<p align="right"><b>한국어</b> | <a href="https://github.com/songpafoden/songpafoden/blob/main/README.en.md">English</a></p>
+<img alt="songpafoden" src="https://raw.githubusercontent.com/songpafoden/songpafoden/main/assets/banner.svg" width="100%">
 
-# 안녕하세요, songpafoden입니다
+## 👾 About Me
 
-**가천대학교에서 인공지능을 공부하며, 배운 것을 직접 실행되는 프로그램으로 만들어 봅니다.**
+- 🎓 Studying AI at **Gachon University**
+- 🛠 I turn what I learn into **programs that actually run**
+- 🤝 GPT and Claude are part of my dev toolkit
 
-AI 모델을 연결한 웹 서비스부터 NumPy로 구현한 CNN, Java 네트워크 게임까지 만들었습니다.
-
-## 대표 프로젝트
+## 🚀 Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/songpafoden/Nasdaq-Recommendation"><b>종목핏 · Nasdaq-Recommendation</b></a><br />
-      <sub>AI 웹 서비스</sub><br /><br />
-      10문항 투자 성향 테스트와 관심 섹터를 바탕으로 나스닥 종목을 보수·공격 전략별로 5개씩 추천합니다. GPT와 Claude를 개발 도구로 활용했습니다.<br /><br />
-      <code>FastAPI</code> <code>HyperCLOVA X</code> <code>Finnhub API</code> <code>pytest</code>
+      <h3>📈 <a href="https://github.com/songpafoden/Nasdaq-Recommendation">Nasdaq Recommendation</a></h3>
+      An AI web app that suggests Nasdaq stocks<br />from a 10-question investment test<br /><br />
+      <code>FastAPI</code> <code>HyperCLOVA X</code> <code>Finnhub</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/songpafoden/computer-vision-experiments"><b>computer-vision-experiments</b></a><br />
-      <sub>컴퓨터 비전 실험</sub><br /><br />
-      CIFAR-10 분류에서 입력 특징을 비교했습니다. 로지스틱 회귀의 정확도는 원본 픽셀 39.99%, HOG와 색상 특징을 결합했을 때 56.26%였습니다. NumPy로 CNN도 구현했습니다.<br /><br />
-      <code>PyTorch</code> <code>NumPy</code> <code>scikit-learn</code> <code>OpenCV</code>
+      <h3>👁 <a href="https://github.com/songpafoden/computer-vision-experiments">Computer Vision</a></h3>
+      CIFAR-10 accuracy <b>39.99% → 56.26%</b><br />by changing features, plus a CNN in NumPy<br /><br />
+      <code>PyTorch</code> <code>NumPy</code> <code>OpenCV</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/songpafoden/Friend_recommendation"><b>Friend_recommendation</b></a><br />
-      <sub>추천 웹페이지 · 팀 프로젝트 · 구현 전체 담당</sub><br /><br />
-      나이, MBTI, 학과, 취미를 점수로 계산해 잘 맞는 친구 10명을 보여줍니다. 가상 데이터를 사용합니다. <a href="https://songpafoden.github.io/Friend_recommendation/">직접 해보기</a><br /><br />
+      <h3>🫶 <a href="https://github.com/songpafoden/Friend_recommendation">Friend Match</a></h3>
+      Finds your 10 best matches by MBTI and hobbies<br />Team project · Sole developer · <a href="https://songpafoden.github.io/Friend_recommendation/">Try it</a><br /><br />
       <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/songpafoden/Quiz-Game"><b>Quiz-Game</b></a><br />
-      <sub>네트워크 프로그램</sub><br /><br />
-      서버가 문제를 보내고 답을 채점하는 퀴즈 게임입니다. 스레드 풀로 최대 20명의 접속을 동시에 처리하도록 만들었습니다.<br /><br />
+      <h3>🎮 <a href="https://github.com/songpafoden/Quiz-Game">Quiz Game</a></h3>
+      A network game where the server asks and grades<br />Designed for up to 20 players at once<br /><br />
       <code>Java</code> <code>Socket</code> <code>Swing</code>
     </td>
   </tr>
 </table>
 
-<sub>더 보기: <a href="https://github.com/songpafoden/applied-ml-experiments">applied-ml-experiments</a> (음악 추천, 문장 난이도 예측, 재난 트윗 분류 실습)</sub>
+🎧 There's also <a href="https://github.com/songpafoden/applied-ml-experiments">music recommendation and NLP coursework</a>
 
-## 사용해 본 기술
+## 🧰 Tech Stack
 
-| 분야 | 기술 |
-|---|---|
-| 언어 | Python, JavaScript, Java, HTML/CSS |
-| AI · 데이터 | PyTorch, scikit-learn, NumPy, pandas, OpenCV |
-| 웹 | FastAPI, 외부 API 연동 |
-| 도구 | Git, GitHub, pytest |
+### 💻 Languages
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+<img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white">
+
+### 🤖 AI & Data
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+<img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
+<img alt="HyperCLOVA X" src="https://img.shields.io/badge/HyperCLOVA%20X-03C75A?style=for-the-badge&logo=naver&logoColor=white">
+
+### 🔧 Web & Tools
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+<img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white">
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+
+## 📊 GitHub Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/songpafoden/songpafoden/main/profile-3d-contrib/profile-night-rainbow.svg">
+  <img alt="3D graph of my GitHub contributions" src="https://raw.githubusercontent.com/songpafoden/songpafoden/main/profile-3d-contrib/profile-season-animate.svg" width="100%">
+</picture>
