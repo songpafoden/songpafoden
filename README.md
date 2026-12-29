@@ -2,7 +2,8 @@
 
 ## 👾 About Me
 
-- 🎓 Studying AI at **Gachon University**
+- 🎓 Studied AI at **Gachon University**
+- ⚡ Working at **KETI**, studying power electronics
 - 🛠 I turn what I learn into **programs that actually run**
 - 🤝 GPT and Claude are part of my dev toolkit
 
@@ -34,6 +35,8 @@
     </td>
   </tr>
 </table>
+
+⚡ New: [power electronics study notes](https://github.com/songpafoden/power-electronics-study), from buck converters to a Vienna rectifier
 
 🎧 There's also <a href="https://github.com/songpafoden/applied-ml-experiments">music recommendation and NLP coursework</a>
 
