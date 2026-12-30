@@ -13,9 +13,9 @@
   <tr>
     <td width="1000">
       <h3>🔧 <a href="https://github.com/songpafoden/converter-fault-diagnosis">Converter Fault Diagnosis</a></h3>
-      A power converter that finds its broken part and keeps running, tested in simulation<br />With a dead current sensor, <b>90 of 90</b> kept running (0 without it) · <a href="https://songpafoden.github.io/converter-fault-diagnosis/">Try the diagnosis demo</a><br /><br />
-      <img alt="6 of 10 steps done. Next: a guide that says what to measure first" src="https://raw.githubusercontent.com/songpafoden/songpafoden/main/assets/progress.svg" width="100%"><br /><br />
-      <b>Next:</b> a guide that tells you what to measure and fix first<br /><br />
+      A power converter that finds its broken part and keeps running, tested in simulation<br />With a dead current sensor, <b>90 of 90</b> kept running (0 without it)<br />Finds the broken part in <b>12 minutes</b> instead of 32 by fault code (estimated check times) · <a href="https://songpafoden.github.io/converter-fault-diagnosis/">Try the diagnosis demo</a><br /><br />
+      <img alt="7 of 10 steps done. Next: the same method on a second circuit" src="https://raw.githubusercontent.com/songpafoden/songpafoden/main/assets/progress.svg" width="100%"><br /><br />
+      <b>Next:</b> the same method on a second circuit<br /><br />
       <code>C</code> <code>PyTorch</code> <code>WebAssembly</code>
     </td>
   </tr>
